@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Elixir, Rust, Open Source - Leandro Pereira"
+    />
+    <title>Contact - Leandro Pereira</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/jetbrains-mono@1.0.6/css/jetbrains-mono.min.css"
+    />
+    <style>
+      body {
+        font-family: "JetBrains Mono", monospace;
+        overflow-y: scroll;
+      }
+    </style>
+  </head>
+  <body class="bg-white dark:bg-gray-900">
+    <header class="border-b border-gray-200 dark:border-gray-800">
+      <nav class="container mx-auto px-4 py-4">
+        <div class="flex items-center justify-between gap-4">
+          <div class="flex items-center">
+            <a href="/" class="text-blue-500 hover:underline">home</a>
+            <span class="mx-2 hidden text-black dark:text-white lg:inline"
+              >/</span
+            >
+            <a
+              href="/projects"
+              class="hidden text-blue-500 hover:underline lg:inline"
+              >projects</a
+            >
+            <span class="mx-2 hidden text-black dark:text-white lg:inline"
+              >/</span
+            >
+            <a
+              href="/talks"
+              class="hidden text-blue-500 hover:underline lg:inline"
+              >talks</a
+            >
+            <span class="mx-2 hidden text-black dark:text-white lg:inline"
+              >/</span
+            >
+            <a
+              href="/posts"
+              class="hidden text-blue-500 hover:underline lg:inline"
+              >posts</a
+            >
+            <span class="mx-2 hidden text-black dark:text-white lg:inline"
+              >/</span
+            >
+            <a
+              href="/contact"
+              class="hidden text-blue-500 hover:underline lg:inline"
+              >contact</a
+            >
+          </div>
+          <div class="hidden items-center space-x-4 lg:flex">
+            <a
+              href="https://github.com/leandrocp"
+              class="text-blue-500 hover:text-blue-600 hover:underline"
+              >github</a
+            >
+            <a
+              href="https://x.com/leandrocesquini"
+              class="text-blue-500 hover:text-blue-600 hover:underline"
+              >twitter</a
+            >
+            <a
+              href="https://bsky.app/profile/leandrocp.bsky.social"
+              class="text-blue-500 hover:text-blue-600 hover:underline"
+              >bluesky</a
+            >
+            <a
+              href="https://www.linkedin.com/in/leandrocesquini/"
+              class="text-blue-500 hover:text-blue-600 hover:underline"
+              >linkedin</a
+            >
+            <a
+              href="https://hex.pm/users/leandrocp"
+              class="text-blue-500 hover:text-blue-600 hover:underline"
+              >hex</a
+            >
+            <a
+              href="https://crates.io/users/leandrocp"
+              class="text-blue-500 hover:text-blue-600 hover:underline"
+              >crates</a
+            >
+            <a
+              href="https://www.npmjs.com/~leandrocp"
+              class="text-blue-500 hover:text-blue-600 hover:underline"
+              >npm</a
+            >
+          </div>
+          <button
+            type="button"
+            id="mobile-menu-button"
+            aria-label="Open menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            class="text-gray-500 hover:text-gray-700 dark:text-gray-300 dark:hover:text-gray-100 lg:hidden"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+        <div
+          id="mobile-menu"
+          class="mt-4 hidden border-t border-gray-200 pt-4 dark:border-gray-800 lg:hidden"
+        >
+          <div class="flex flex-col gap-3">
+            <a href="/projects" class="text-blue-500 hover:underline"
+              >projects</a
+            >
+            <a href="/talks" class="text-blue-500 hover:underline">talks</a>
+            <a href="/posts" class="text-blue-500 hover:underline">posts</a>
+            <a href="/contact" class="text-blue-500 hover:underline"
+              >contact</a
+            >
+          </div>
+          <div
+            class="mt-4 grid grid-cols-2 gap-3 border-t border-gray-200 pt-4 dark:border-gray-800"
+          >
+            <a
+              href="https://github.com/leandrocp"
+              class="text-blue-500 hover:underline"
+              >github</a
+            >
+            <a
+              href="https://x.com/leandrocesquini"
+              class="text-blue-500 hover:underline"
+              >twitter</a
+            >
+            <a
+              href="https://bsky.app/profile/leandrocp.bsky.social"
+              class="text-blue-500 hover:underline"
+              >bluesky</a
+            >
+            <a
+              href="https://www.linkedin.com/in/leandrocesquini/"
+              class="text-blue-500 hover:underline"
+              >linkedin</a
+            >
+            <a
+              href="https://hex.pm/users/leandrocp"
+              class="text-blue-500 hover:underline"
+              >hex</a
+            >
+            <a
+              href="https://crates.io/users/leandrocp"
+              class="text-blue-500 hover:underline"
+              >crates</a
+            >
+            <a
+              href="https://www.npmjs.com/~leandrocp"
+              class="text-blue-500 hover:underline"
+              >npm</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+      <div class="max-w-4xl mx-auto space-y-16">
+        <h1 class="text-3xl font-bold text-gray-900 dark:text-white">
+          $ contact
+        </h1>
+        <dl
+          class="grid grid-cols-[5.5rem_minmax(0,1fr)] gap-x-4 gap-y-4 break-words sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-x-6 sm:text-lg text-gray-600 dark:text-gray-300"
+        >
+          <dt class="text-gray-900 dark:text-white">email</dt>
+          <dd>my first name @ this domain</dd>
+
+          <dt class="text-gray-900 dark:text-white">discord</dt>
+          <dd>leandrocp</dd>
+
+          <dt class="text-gray-900 dark:text-white">github</dt>
+          <dd>
+            <a
+              href="https://github.com/leandrocp"
+              class="text-blue-500 hover:underline"
+              >leandrocp</a
+            >
+          </dd>
+
+          <dt class="text-gray-900 dark:text-white">twitter</dt>
+          <dd>
+            <a
+              href="https://x.com/leandrocesquini"
+              class="text-blue-500 hover:underline"
+              >@leandrocesquini</a
+            >
+          </dd>
+
+          <dt class="text-gray-900 dark:text-white">bluesky</dt>
+          <dd>
+            <a
+              href="https://bsky.app/profile/leandrocp.bsky.social"
+              class="text-blue-500 hover:underline"
+              >@leandrocp.bsky.social</a
+            >
+          </dd>
+
+          <dt class="text-gray-900 dark:text-white">linkedin</dt>
+          <dd>
+            <a
+              href="https://www.linkedin.com/in/leandrocesquini/"
+              class="text-blue-500 hover:underline"
+              >leandrocesquini</a
+            >
+          </dd>
+        </dl>
+      </div>
+    </main>
+
+    <script>
+      const menuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuButton.addEventListener("click", function () {
+        const isOpen = !mobileMenu.classList.toggle("hidden");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute(
+          "aria-label",
+          isOpen ? "Close menu" : "Open menu",
+        );
+      });
+    </script>
+  </body>
+</html>
